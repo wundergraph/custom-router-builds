@@ -3,7 +3,7 @@ module github.com/wundergraph/custom-router-builds
 go 1.26.0
 
 require (
-	github.com/wundergraph/cosmo/router v0.0.0-20261218133130-7a14447c7983
+	github.com/wundergraph/cosmo/router v0.0.0-20261218203216-5e008ed66337
 	go.uber.org/zap v1.27.1
 )
 

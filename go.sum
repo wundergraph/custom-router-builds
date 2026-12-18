@@ -346,8 +346,8 @@ github.com/vektah/gqlparser/v2 v2.5.30 h1:EqLwGAFLIzt1wpx1IPpY67DwUujF1OfzgEyDsL
 github.com/vektah/gqlparser/v2 v2.5.30/go.mod h1:D1/VCZtV3LPnQrcPBeR/q5jkSQIPti0uYCP/RI0gIeo=
 github.com/wundergraph/astjson v1.1.0 h1:xORDosrZ87zQFJwNGe/HIHXqzpdHOFmqWgykCLVL040=
 github.com/wundergraph/astjson v1.1.0/go.mod h1:h12D/dxxnedtLzsKyBLK7/Oe4TAoGpRVC9nDpDrZSWw=
-github.com/wundergraph/cosmo/router v0.0.0-20261218133130-7a14447c7983 h1:zLA9GH06tivJ3xTU/4gonzezVC7+QLZh3WLl83lw1/s=
-github.com/wundergraph/cosmo/router v0.0.0-20261218133130-7a14447c7983/go.mod h1:zBVyOeqySObSKTvsQV0cA9fdCbwmOUmmAHCWlgq2v4Q=
+github.com/wundergraph/cosmo/router v0.0.0-20261218203216-5e008ed66337 h1:D3SKO/OleDcOgq0718F9c6BunJx7SuHJ5AZWFTgb0lo=
+github.com/wundergraph/cosmo/router v0.0.0-20261218203216-5e008ed66337/go.mod h1:zBVyOeqySObSKTvsQV0cA9fdCbwmOUmmAHCWlgq2v4Q=
 github.com/wundergraph/go-arena v1.3.0 h1:n0ng5a1vbd8YGq1u3rMr0vPU5f6AZ1BXIiUhL1UIok8=
 github.com/wundergraph/go-arena v1.3.0/go.mod h1:ROOysEHWJjLQ8FSfNxZCziagb7Qw2nXY3/vgKRh7eWw=
 github.com/wundergraph/graphql-go-tools/v2 v2.37.1 h1:c3nsBDRFvC83kRrp/dYlliJNIac3mkndvJLACmCfXZE=
